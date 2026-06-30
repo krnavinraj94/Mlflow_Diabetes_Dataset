@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+mlflow.db
+mlruns/
+mlartifacts/
+diabetes_actual_vs_predicted.png
+diabetes_feature_coefficients.png
+.vscode/

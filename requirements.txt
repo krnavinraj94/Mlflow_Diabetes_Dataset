@@ -1,0 +1,5 @@
+mlflow[genai]
+scikit-learn
+matplotlib
+pandas pandas
+numpy
